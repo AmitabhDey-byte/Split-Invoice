@@ -1,0 +1,62 @@
+[
+  {
+    "id": "checkout-locked",
+    "title": "Checkout is locked",
+    "keywords": "checkout locked grey disabled cannot pay waiting approval count client link unlock",
+    "text": "Checkout opens after every collaborator approves the current milestone revision. Open the project’s Payment plan and check the approval count for that milestone. Share the individual Review links with anyone whose approval is missing. Once all approvals are recorded, open Client checkout. A hosted operator may also have disabled testnet checkout. The checkout page will say so."
+  },
+  {
+    "id": "expired-link",
+    "title": "A review link expired or stopped working",
+    "keywords": "expired unavailable revoked invalid 404 replace rotate lost link copy review fresh stale shared",
+    "text": "Ask the project owner for a new link. The owner can open the milestone, choose Share links, select Replace links, and confirm the replacement. Old URLs stop working immediately. Replacing links keeps existing approvals for the same revision. Share each collaborator’s review link only with that person."
+  },
+  {
+    "id": "payment-processing",
+    "title": "A payment is still processing",
+    "keywords": "processing pending confirming check payment stuck failed resend duplicate twice retries retry timeout reconciliation",
+    "text": "Open the milestone’s original checkout link and choose Check payment. SplitInvoice looks up the recorded test transaction and reuses it when retrying. If the checkout link expired, ask the owner for a new one. If the app says the attempt expired or was rejected, retry from the same milestone instead of creating a different payment plan."
+  },
+  {
+    "id": "edit-split",
+    "title": "Update a split after an approval",
+    "keywords": "edit change adjust split revision amounts approvals reset cleared stale reviewed revoke total",
+    "text": "Select a milestone and choose Edit split. Update the individual amounts while keeping the original milestone total. Saving changed amounts creates a new revision and clears the milestone’s previous approvals. Everyone must approve the new revision before the client can pay. A pending or settled payment locks the split."
+  },
+  {
+    "id": "create-project",
+    "title": "Set up a project and its milestones",
+    "keywords": "new create project invoice client milestone setup team collaborator add due date demo sample deposit amounts",
+    "text": "Open the workspace and select New project. Add the project name, client, description, and two to eight named collaborators. Set up one to ten milestones with a name, due date, description, and an amount for each collaborator. Use the sample Orbit launch film project if you want to try the workflow with example data."
+  },
+  {
+    "id": "review-split",
+    "title": "Review and approve your share",
+    "keywords": "approve review receiving wallet personal invitation collaborator without account login sign confirm amount address",
+    "text": "Open the individual Review link from the project owner. Check the milestone revision, your amount, and your generated receiving wallet, then select Approve amount and wallet. A workspace account is not required for this. If the amount looks wrong, ask the owner to update the split before you approve it."
+  },
+  {
+    "id": "find-receipt",
+    "title": "Find and verify a receipt",
+    "keywords": "receipt settled completed explorer proof verify confirmed hash ledger transactions history download paid record",
+    "text": "Open the project and choose Receipts. A settled milestone shows its confirmation and a View transaction link. The checkout page also shows the receipt after confirmation. The Stellar explorer lists each transfer in the same testnet transaction. The project’s Activity tab records the approval and settlement events."
+  },
+  {
+    "id": "testnet-only",
+    "title": "Demo wallets and test funds",
+    "keywords": "testnet real money funds token SPLITUSD mainnet stellar usdc wallet test currency fees refund",
+    "text": "SplitInvoice checkout uses generated wallets and SPLITUSD on Stellar testnet. SPLITUSD has no monetary value. You do not need to send any funds or connect a real wallet to use the demo. There is no real-money checkout or refund workflow. Testnet transaction information is public."
+  },
+  {
+    "id": "account-access",
+    "title": "Get help with an account or error",
+    "keywords": "sign login signin account password forgot recovery reset session email contact support request ID expired",
+    "text": "If your session expires, sign in again from the workspace. Registration asks for a password of at least 12 characters. The current preview does not have self-service password recovery. Use the Contact page if you need support, and include the request ID shown with an error when available."
+  },
+  {
+    "id": "cookie-settings",
+    "title": "Change optional cookie settings",
+    "keywords": "cookie cookies accept reject remove clear preferences consent banner privacy browser optional remember chatbot theme light dark mode",
+    "text": "Open Cookie settings in the site footer or Privacy Policy. Accept optional cookies to remember your light or dark theme and whether the help assistant is open. Rejecting clears both saved preferences. You can still change the theme from the header, sign in, and use Help. Chat messages are never stored in cookies."
+  }
+]
