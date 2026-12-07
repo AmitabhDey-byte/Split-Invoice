@@ -1,0 +1,248 @@
+.help-page {
+  padding-block-start: clamp(38px, 5.25vw, 76px);
+}
+
+.help-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+  align-items: start;
+  gap: clamp(20px, 4vw, 54px);
+  margin-top: 30px;
+}
+
+.help-assistant header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.help-assistant header > svg {
+  color: var(--accent);
+}
+
+.help-assistant header h2,
+.help-library h2 {
+  font:
+    800 1.12rem Manrope,
+    sans-serif;
+  letter-spacing: -0.025em;
+}
+
+.help-assistant header p,
+.help-privacy {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+
+.assistant-chevron-closed {
+  rotate: -90deg;
+}
+
+.help-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-block: 17px;
+}
+
+.help-suggestions .button {
+  white-space: normal;
+  text-align: left;
+}
+
+.help-thread {
+  max-height: min(48svh, 440px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scroll-padding-block: 8px;
+}
+
+.help-thread:not(:empty) {
+  margin-block: 13px;
+  padding-right: 4px;
+}
+
+.help-turn {
+  display: grid;
+  gap: 8px;
+  margin-block: 9px;
+  overflow-wrap: anywhere;
+}
+
+.help-question {
+  justify-self: end;
+  max-width: 88%;
+  padding: 9px 12px;
+  border: 1px solid var(--accent-border);
+  border-radius: 11px 11px 2px 11px;
+  background: var(--accent-soft);
+}
+
+.help-answer {
+  padding: 11px 12px;
+  border: 1px solid var(--border);
+  border-radius: 11px 11px 11px 2px;
+  background: var(--inset);
+  line-height: 1.58;
+}
+
+.help-answer p {
+  white-space: pre-wrap;
+}
+
+.help-answer > span {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.help-answer ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 9px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.help-answer a,
+.help-privacy a,
+.cookie-banner a,
+.cookie-settings {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.help-answer a {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  font-size: 0.83rem;
+}
+
+.assistant-loading {
+  min-height: 46px;
+}
+
+.help-compose {
+  margin-top: 13px;
+}
+
+.help-compose label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.help-compose > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 8px;
+}
+
+.help-compose textarea {
+  width: 100%;
+  resize: vertical;
+  font: inherit;
+  padding: 9px 10px;
+  color: var(--text);
+  background: var(--inset);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.help-compose textarea:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.help-privacy {
+  margin-top: 8px;
+}
+
+.help-library article {
+  padding-block: 17px;
+  scroll-margin-top: 22px;
+  border-bottom: 1px solid var(--border);
+}
+
+.help-library h3 {
+  font-size: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.help-library p {
+  margin-top: 6px;
+  color: var(--muted);
+  line-height: 1.58;
+}
+
+.cookie-banner {
+  position: fixed;
+  z-index: 5;
+  inset: auto clamp(12px, 3vw, 36px) 14px auto;
+  width: min(415px, calc(100% - 24px));
+  padding: 17px;
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  background: var(--panel);
+  box-shadow: 0 12px 36px var(--shadow);
+}
+
+.cookie-banner h2 {
+  font-size: 1.02rem;
+}
+
+.cookie-banner p {
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 0.86rem;
+  line-height: 1.58;
+}
+
+.cookie-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.cookie-actions .button {
+  white-space: normal;
+}
+
+.cookie-settings {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: inherit;
+}
+
+.clear-chat {
+  font-size: 0.83rem;
+}
+
+.cookie-banner-space {
+  padding-bottom: 180px;
+}
+
+@media (max-width: 790px) {
+  .help-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 945px) and (min-height: 800px) {
+  .help-assistant {
+    position: sticky;
+    top: 22px;
+  }
+}
