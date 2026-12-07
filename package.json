@@ -1,0 +1,25 @@
+{
+  "name": "splitinvoice",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "uv run --directory backend --locked uvicorn app.main:create_app --factory --host 127.0.0.1 --port 4317",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "lucide-react": "^1.87.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "vite": "^8.4.1"
+  }
+}
