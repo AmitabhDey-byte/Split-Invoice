@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: Manrope, system-ui, sans-serif;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--canvas);
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+:is(:root, .night-hero, .night-hero .landing-header) {
+  --canvas: light-dark(#f6f7f3, #090f10);
+  --text: light-dark(#192820, #f5efe2);
+  --muted: light-dark(#4e6156, #a9b8ae);
+  --inset: light-dark(#f0f3ed, #101615);
+  --surface: light-dark(#fcfdf9, #121b19);
+  --panel: light-dark(#fff, #141d1b);
+  --border: light-dark(#cdd8ce, #33403a);
+  --border-strong: light-dark(#7a9180, #607f68);
+  --hover: light-dark(#e8efe7, #283630);
+  --accent: light-dark(#245b3e, #cce9c3);
+  --accent-soft: light-dark(#e4efe4, #22342a);
+  --accent-border: light-dark(#9eb7a3, #46604b);
+  --on-accent: light-dark(#fff, #16251a);
+  --accent-hover: light-dark(#194a30, #e1f5dc);
+  --warning: light-dark(#79501a, #f1d5a2);
+  --info: light-dark(#3f4e95, #d5dcff);
+  --focus: light-dark(#245b3e, #f1d5a2);
+  --shadow: light-dark(#20352618, #0005);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-width: 280px;
+}
+button,
+input {
+  font: inherit;
+}
+button {
+  color: inherit;
+  cursor: pointer;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+.theme-toggle {
+  display: inline-grid;
+  flex: 0 0 44px;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  transition:
+    background 0.18s,
+    border-color 0.18s;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent);
+  background: var(--hover);
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 4px;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+svg {
+  flex-shrink: 0;
+  vertical-align: middle;
+  stroke-width: 1.7;
+}
+[hidden] {
+  display: none !important;
+}
+
+.screen {
+  min-height: 100svh;
+}
+.screen-content,
+.loading-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  gap: 14px;
+  padding: 20px;
+  min-height: 68svh;
+}
+.loading-inline {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 130px;
+  color: var(--muted);
+}
+.loading-screen {
+  min-height: 100svh;
+  color: var(--muted);
+}
+.loader-ring {
+  display: inline-block;
+  height: 22px;
+  width: 22px;
+  border: 2px solid var(--border-strong);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+@keyframes spin {
+  to {
+    rotate: 360deg;
+  }
+}
+.screen-content h1 {
+  font-size: clamp(2rem, 4.8vw, 3.5rem);
+  letter-spacing: -0.055em;
+  line-height: 1.12;
+}
+.screen-content p {
+  color: var(--muted);
+  margin-top: 8px;
+}
+.screen-content code {
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loader-ring {
+    animation: none;
+  }
+}
